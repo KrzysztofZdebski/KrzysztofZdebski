@@ -1,32 +1,33 @@
-### About me🧑:
-I am Computer and Telecommunications Engineering student at AGH.<br/>
-I am interested in learning DSP and web development and would 💖 to grow my knowledge in these Technologies.
+## Hi, I'm Krzysztof 👋
 
-- 🔭 I’m currently working on Full-stack Web Development.
-- 🌱 I’m currently learning about Digital Signal Processing.
-- ⚡ Fun fact: I 💖 to code 24x7.
-- ⚔️ I 💖 fantasy, sci-fi and weightlifting 🏋️.
+ICT engineering student at AGH Kraków (B.Sc. in January 2027) and working student in Nokia's RAN R&D, where I build LLM tooling for people who write 5G/6G specifications.
 
-<details open="True">
-<summary>
-Languages and Tools🛠:
-</summary>
-  <br/>
-<code><img height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/960px-Logo_C_sharp.svg.png"></code>
-<code><img height="40" src="https://cdn.worldvectorlogo.com/logos/unity-69.svg"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code> 
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="40" src="https://cdn.iconscout.com/icon/free/png-512/c-programming-569564.png"></code>
-<code><img height="40" src="https://img.icons8.com/?size=100&id=40669&format=png&color=000000"></code>
-<code><img height="40" src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000"></code>
-<code><img height="40" src="https://img.icons8.com/?size=100&id=r5Y16PcDkoWI&format=png&color=000000"></code>
-<code><img height="40" src="https://img.icons8.com/?size=100&id=13441&format=png&color=000000"></code>
-<code><img height="40" src="https://img.icons8.com/?size=100&id=ewGOClUtmFX4&format=png&color=000000"></code>
-<code><img height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/993px-Postgresql_elephant.svg.png"></code>
-<code><img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/50cc836d-c54b-4586-a936-ff7f79943384" /></code>
-<code><img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/en/1/1e/Phoenix_Framework_Logo.svg"></code>
+I like software that sits close to the network: telecom, signal processing, Linux and the infrastructure that keeps it all running. Long term I'm heading towards C++ and 6G.
+
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Unpaper**](https://github.com/full-spectrum-3d/Unpaper) | 🏆 HackNation 2026 finalist. Turns paper forms (PDF, DOCX, XLSX, ODS, scans) into ready-to-import e-service forms for public administration. I led the backend: document extraction and OCR, LLM analysis, and a deterministic form builder with auto-repair. | Python, FastAPI, Ollama, Modal, Tesseract, Docker |
+| [**medi-tracker**](https://github.com/KrzysztofZdebski/medi-tracker) | Android app for tracking medicines: scan an EAN or GS1 DataMatrix code, match it against the Polish medicinal products registry, get dose reminders. Comes with a small server for accounts and end-to-end encrypted backups. | Kotlin, Jetpack Compose, Rust (axum), SQLite |
+| [**UMwTI**](https://github.com/KrzysztofZdebski/UMwTI) | Polish handwriting recognition. A preprocessing pipeline turned ~300 scanned letters into 2,585 labelled text lines, then I fine-tuned TrOCR on them. | Python, OpenCV, PyTorch, Hugging Face |
+| [**auction_platform**](https://github.com/KrzysztofZdebski/auction_platform) | Database for an electronics auction platform: 3NF schema, PL/pgSQL triggers for validation and auditing, transaction demos across isolation levels, roles and pgcrypto. | PostgreSQL, PL/pgSQL |
+| [**PassManager**](https://github.com/KrzysztofZdebski/PassManager) | Password manager with a Spring Boot REST API, AES-encrypted storage and a browser-extension client. | Java, Spring Boot |
+| [**Pokemon_Arena**](https://github.com/KrzysztofZdebski/Pokemon_Arena) | Real-time multiplayer battles over WebSockets: matchmaking, turn sync and JWT-authenticated sockets. | Python, Flask, React, Docker |
+
+### What I'm working on now
+
+- **B.Sc. thesis:** a radar sensor simulator (C++ in Unreal Engine 5 + a MATLAB 24 GHz FMCW signal chain) for classifying drones, compared against camera-based models.
+- **Forest IoT:** a LoRa microphone network on ESP32-C6 that detects chainsaws. My part is the TDOA localisation model.
+- **At Nokia:** an LLM review service for 5G/6G specification changes, running in Gerrit/Zuul/Jenkins CI.
+
+### Tech I use
+
+- **Languages:** Python, C++, Bash, TypeScript, Java, Kotlin, C#, Elixir, SQL, MATLAB
+- **Infra:** Linux, Docker, Git/Gerrit, Zuul, Jenkins, GitLab CI, a self-hosted home server
+- **AI:** LLM agents, Ollama, PyTorch, Hugging Face; Cursor and Claude Code every day
+- **Telecom:** LTE/5G NR, DSP, channel coding, Cisco CCNAv7
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/krzysztof-zdebski-104a902ba/)
