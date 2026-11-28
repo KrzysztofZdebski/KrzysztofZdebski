@@ -85,7 +85,6 @@
 ### 🔭 Right now
 
 - 📡 **B.Sc. thesis:** radar simulator in Unreal Engine 5 (C++) + MATLAB, to tell drones apart by radar vs camera
-- 🌲 **Forest IoT:** LoRa microphones on ESP32 that catch chainsaws; I'm locating them with TDOA
 - 🤖 **At Nokia:** LLM agents reviewing 5G/6G spec changes in CI
 - 🧰 Daily drivers: Cursor, Claude Code, a self-hosted Ubuntu box
 
