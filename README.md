@@ -3,7 +3,7 @@
 # Hi, I'm Krzysztof 👋
 
 <a href="https://github.com/KrzysztofZdebski">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=LLM+tooling+for+5G%2F6G+specs+%40+Nokia;Telecom+%C2%B7+DSP+%C2%B7+Linux;On+my+way+to+C%2B%2B+and+6G" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=LLM+tooling+for+5G%2F6G+specs+%40+Nokia;Telecom+%C2%B7+DSP+%C2%B7+Linux" alt="Typing SVG" />
 </a>
 
 <p>
